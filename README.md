@@ -1,1 +1,0 @@
-# Practica-de-laboratorio-Actividad-practica-
